@@ -1,0 +1,10 @@
+@font-face{font-family:A;src:url(img/AtkinsonHyperlegible-Regular.ttf)}
+@font-face{font-family:A;font-weight:700;src:url(img/AtkinsonHyperlegible-Bold.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#2a1630;font:18px/1.6 A,system-ui,sans-serif}
+header{background:#f0a02c;padding:18px 20px}header>div,main,footer{max-width:780px;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{color:#2a1630;font-weight:700;padding:8px 0}
+.gra{display:flex;gap:24px;align-items:center;padding-top:18px}.gra img{width:150px;height:150px;border-radius:32px;flex:none}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 8px}h2{font-size:25px;line-height:1.25;margin:40px 0 10px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:0 0 14px}main,footer{padding:10px 20px 30px}main>img{max-width:100%;height:auto;margin:18px 0}a{color:#7a2f86}li{margin-bottom:6px}
+.krotko{background:#fdeecb;padding:18px 20px;margin-top:22px}footer{border-top:1px solid #e6d6b0;font-size:16px}
+@media(max-width:520px){.gra{align-items:flex-start}.gra img{width:92px;height:92px;border-radius:20px}}
